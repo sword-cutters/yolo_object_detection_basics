@@ -19,4 +19,3 @@ A Python project that uses YOLOv8 and OpenCV to detect objects in real time thro
 4. Install: pip install -r requirements.txt
 5. Run: python object_detection.py
 
-Press q to quit.
